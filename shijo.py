@@ -24,7 +24,7 @@ karendaa = {
     "dia 8": ("yoka", "よか"),
     "dia 9": ("kokonoka", "ここのか"),
     "dia 10": ("toka", "とか"),
-    "QUALSEVOL DIA (2７)": ("nijuushichinichi", "にじゅうしちにち"),
+    "QUALSEVOL DIA (27)": ("nijuushichinichi", "にじゅうしちにち"),
     "matí": ("kesa", "けさ"),
 
 }
@@ -90,7 +90,7 @@ karada = {
 
 # Menjar
 menjar = {
-    None
+    "s": ""
 }
 
 # Escolar
@@ -103,7 +103,7 @@ escolar = {
     "taula": ("teeburu", "テーブル", "てえぶる"),
     "escriptori": ("tsukue", "つくえ"),
     "rellotge": ("tokee", "とけい"),
-    "diccionari": ("shijo""しじょ"),
+    "diccionari": ("shijo", "しじょ"),
     "clau": ("kagi", "かぎ"),
     "ploma": ("pen", "ペン"),
     "bolígraf": ("boorupen", "ボルペン"),
@@ -112,11 +112,14 @@ escolar = {
 # A classe
 classe = {
     "llegeix": ("yonde", "よんで"),
-    "s": None
+    "s": ""
 }
 
 # Shijo (general)
 general = {
     "tela": ("nuno", "ぬの"),
-    "s": None
+    "s": ""
 }
+
+
+TOTS = karendaa | iro | persones | shokugyo | kuni | converses | mesures | karada | menjar | escolar | classe | general
