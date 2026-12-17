@@ -78,7 +78,7 @@ kaiwa = {
     "Qui ets?": ("anata wa, dare desuka", "anata wa, donata desuka", "あなたはだれですか", "あなたはどなたですか"),
     "Com et dius?": ("onamae wa nan desuka", "おなまえはなんですか"),
     "Gràcies": ("arigatougozaimasu", "arigatougozaimasuta", "ありがとうございます", "ありがとうございますた"),
-    "Com estàs?": ("genku desuka", "げんきですか"),
+    "Com estàs?": ("genki desuka", "げんきですか"),
     "Estic bé": ("hai, genku desu", "はい、げんきです"),
     "Estic mig mig": ("maa maa, desu", "まあまあ、です"),
     "No estic bé": ("iie, jyaarimasen", "いいえじゃありません"),
@@ -214,7 +214,7 @@ particules = {
 koresoreare = {
     "Esto, eso, aquello": ("kore, sore, are", "これ、それ、あれ"),
     "Aquí, ahi, allá": ("koko, soko, asoko", "ここ、そこ、あそこ"),
-    "Este libro, ese libro, aquel libro": ("kono han, sono han, ano han", "このはん、そのはん、あのはん"),
+    "Este libro, ese libro, aquel libro": ("kono hon, sono hon, ano hon", "このほん、そのほん、あのほん"),
 }
 
 

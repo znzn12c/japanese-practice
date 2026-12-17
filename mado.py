@@ -9,15 +9,18 @@ from shijo import * # temporal
 
 pygame.init()
 
-WIDTH = 998
-HEIGHT = 735
+
+screen_width, screen_height = pygame.display.get_desktop_sizes()[0]
+
+WIDTH = screen_width*0.52
+HEIGHT = screen_height*0.68
 FONT = str(Path(__file__).parent / "NotoSansJP" / "static" / "NotoSansJP-ExtraBold.ttf")
 FONT_COLOR = (0,0,0)
 FONT_SIZE = 60
 FONT_WEIGHT = 700
 
 # Es pot canviar el diccionari en funció de què es vol estudiar, en el futur potser es pot fer directament des del programa encès
-SHIJO = classe # De moment, les opcions són TOTS, REPAS, o ULTIMA_CLASSE (categories de l'última classe, més ben dit)
+SHIJO = TOTS # De moment, les opcions són TOTS, REPAS, o ULTIMA_CLASSE (categories de l'última classe, més ben dit)
 
 mado = pygame.display.set_mode((WIDTH, HEIGHT)) # returns a surface (everything in pygame are surfaces)
 pygame.display.set_caption("Pràctica de japonès, しじょ")
