@@ -100,6 +100,13 @@ while running:
                     definitive_answer = []
                 else:
                     answer = answer[:-1]
+            elif event.key == pygame.K_UP:
+                print("SSSSKIP")
+                all_words_catalan.remove(word)
+                word = all_words_catalan[rn(0,len(all_words_catalan)-1)]
+                answer = ""
+                definitive_answer = []
+                correct_at_first = True
 
         elif event.type == pygame.TEXTINPUT:
             answer += event.text
