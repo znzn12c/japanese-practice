@@ -21,46 +21,45 @@ karendaa = {
     "dia 5": ("itsuka", "いつか"),
     "dia 6": ("muika", "むいか"),
     "dia 7": ("nanoka", "なのか"),
-    "dia 8": ("yoka", "よか"),
+    "dia 8": ("youka", "ようか"),
     "dia 9": ("kokonoka", "ここのか"),
-    "dia 10": ("toka", "とか"),
+    "dia 10": ("tooka", "とおか"),
     "dia 20": ("hatsuka", "はつか"),
     "QUALSEVOL DIA (27)": ("nijuushichinichi", "にじゅうしちにち"),
     "matí": ("kesa", "けさ"),
-
 }
 
 # Iro
 iro = {
     "blanc": ("shiro", "しろ"),
-    "taronja": ("orengi", "おれんぎ", "オレンギ"),
+    "taronja": ("orenji", "おれんじ", "オレンジ"),
     "groc": ("kiiro", "きいろ"),
     "blau": ("ao", "あお"),
     "vermell": ("aka", "あか"),
-    "marró": ("chairo", "ちゃいろ"), # color de tè
+    "marró": ("chairo", "ちゃいろ"), # color de te
     "rosa": ("pinku", "ぴんく", "ピンク"),
     "gris": ("haiiro", "はいいろ"), # color de cendra
     "verd": ("midori", "みどり"),
-    "negre": ("kuro", "くろ")
+    "negre": ("kuro", "くろ"),
 }
 
 # Persones
 persones = {
     "ell": ("kare", "かれ"),
-    "ella": ("kanojo", "かのじょ")
+    "ella": ("kanojo", "かのじょ"),
 }
 
-# Shokugyo
-shokugyo = {
+# Shokugyou
+shokugyou = {
     "matemàtic": ("suugakuka", "すうがくか"),
     "músic": ("ongakuka", "おんがくか"),
     "escriptor": ("sakka", "さっか"),
     "metge": ("isha", "いしゃ"),
     "empleat": ("kaishain", "かいしゃいん"),
-    "caixer": ("teninsan", "てにｎ"),
+    "caixer": ("ten'insan", "てんいんさん"),
     "client": ("okyakusan", "おきゃくさん"),
     "professor": ("kyoushi", "きょうし"),
-    "estudiant": ("gakusei", "がくせい")
+    "estudiant": ("gakusei", "がくせい"),
 }
 
 # Kuni
@@ -69,26 +68,26 @@ kuni = {
     "França": ("furansu", "ふらんす", "フランス"),
     "Alemanya": ("doitsu", "どいつ", "ドイツ"),
     "Xina": ("chuugoku", "ちゅうごく"),
-    "Korea": ("kankoku", "かんこく"),
-    "Japó": ("nihon", "にほん")
+    "Corea": ("kankoku", "かんこく"),
+    "Japó": ("nihon", "にほん"),
 }
 
 # Kaiwa (converses)
 kaiwa = {
-    "Qui ets?": ("anata wa, dare desuka", "anata wa, donata desuka", "あなたはだれですか", "あなたはどなたですか"),
-    "Com et dius?": ("onamae wa nan desuka", "おなまえはなんですか"),
-    "Gràcies": ("arigatougozaimasu", "arigatougozaimasuta", "ありがとうございます", "ありがとうございますた"),
-    "Com estàs?": ("genki desuka", "げんきですか"),
-    "Estic bé": ("hai, genku desu", "はい、げんきです"),
-    "Estic mig mig": ("maa maa, desu", "まあまあ、です"),
-    "No estic bé": ("iie, jyaarimasen", "いいえじゃありません"),
+    "Qui ets?": ("anata wa dare desu ka?", "anata wa donata desu ka?", "あなたはだれですか", "あなたはどなたですか"),
+    "Com et dius?": ("onamae wa nan desu ka?", "おなまえはなんですか"),
+    "Gràcies": ("arigatou gozaimasu", "arigatou gozaimashita", "ありがとうございます", "ありがとうございました"),
+    "Com estàs?": ("genki desu ka?", "げんきですか"),
+    "Estic bé": ("hai, genki desu", "はい、げんきです"),
+    "Estic mig mig": ("maamaa desu", "まあまあです"),
+    "No estic bé": ("iie, genki ja arimasen", "いいえ、げんきじゃありません"),
 }
 
 # Adjectius
 adjectius = {
     "llarg": ("nagai", "ながい"),
     "gran": ("ookii", "おおきい"),
-    "petit": ("chiisai", "ちいさい")
+    "petit": ("chiisai", "ちいさい"),
 }
 
 # Karada (parts del cos)
@@ -103,37 +102,37 @@ karada = {
     "coll": ("kubi", "くび"),
     "espatlles": ("kata", "かた"),
     "colze": ("hiji", "ひじ"),
-    "genoll": ("hiza", "ひざ")
+    "genoll": ("hiza", "ひざ"),
 }
 
 # Menjar
 menjar = {
     "sal": ("shio", "しお"),
-    "sucre": ("satoo", "さとう"),
+    "sucre": ("satou", "さとう"),
     "cru": ("nama", "なま"),
     "ordi": ("mugi", "むぎ"),
-    "gra d'arròs": ("gome", "ごめ"),
+    "gra d'arròs": ("kome", "こめ"),
     "ou": ("tamago", "たまご"),
     "préssec": ("momo", "もも"),
     "pruna": ("sumomo", "すもも"),
     "bastonets": ("hashi", "はし"),
-    "resposa bastonets": ("hashioki", "はしおき"),
+    "reposabastonets": ("hashioki", "はしおき"),
     "llegums": ("mame", "まめ"),
 }
 
 # Animals
-doobutsu = {
+doubutsu = {
     "ocell": ("tori", "とり"),
     "esquirol": ("risu", "りす"),
-    "elefant": ("zoo", "ぞう"),
+    "elefant": ("zou", "ぞう"),
     "hipopòtam": ("kaba", "かば"),
     "conill": ("usagi", "うさぎ"),
     "panda": ("panda", "パンダ", "ぱんだ"),
-    "koala": ("koala", "コアラ", "こあら"),
+    "koala": ("koara", "コアラ", "こあら"),
     "girafa": ("kirin", "きりん"),
-    "mussol": ("fukuro", "ふくろう"),
-    "prerezós": ("namakemono", "なまけもの"),
-    "mico": ("maru", "まる"),
+    "mussol": ("fukurou", "ふくろう"),
+    "peresós": ("namakemono", "なまけもの"),
+    "mico": ("saru", "さる"),
 }
 
 # Escolar
@@ -145,11 +144,11 @@ escolar = {
     "llibreta": ("nooto", "ノート", "のおと"), # si la conversió a katakana no és automàtica, a l'hora de practicar es pot escriure directament en hiragana
     "taula": ("teeburu", "テーブル", "てえぶる"),
     "escriptori": ("tsukue", "つくえ"),
-    "rellotge": ("tokee", "とけい"),
-    "diccionari": ("shijo", "しじょ"),
+    "rellotge": ("tokei", "とけい"),
+    "diccionari": ("jisho", "じしょ"),
     "clau": ("kagi", "かぎ"),
     "ploma": ("pen", "ペン", "ぺん"),
-    "bolígraf": ("boorupen", "ボルペン"),
+    "bolígraf": ("boorupen", "ボールペン"),
 }
 
 # A classe
@@ -159,47 +158,47 @@ classe = {
     "mira": ("mite", "みて"),
     "repeteix": ("kurikaeshite", "くりかえして"),
     "para el carro": ("chotto matte kudasai", "ちょっとまってください"),
-    "una altra vegada": ("moo ichido onegaishimasu", "もういちどおねがいします"),
+    "una altra vegada": ("mou ichido onegaishimasu", "もういちどおねがいします"),
     "pregunta": ("shitsumon", "しつもん"),
-    "alguna pregunta?": ("shitsumonga", "しつもんが"),
+    "alguna pregunta?": ("shitsumon ga arimasu ka?", "しつもんがありますか"),
     "següent": ("tsugi", "つぎ"),
     "últim": ("saigo", "さいご"),
-    "així és": ("soodesu", "そうです"), # també podria ser "correcte"
+    "així és": ("sou desu", "そうです"), # també podria ser "correcte"
     "incorrecte": ("chigaimasu", "ちがいます"),
     "cert": ("maru", "まる"),
     "fals": ("batsu", "ばつ"),
-    "som-hi": ("dewa", "でわ")
+    "som-hi": ("dewa", "では"),
 }
 
-# Bajo (llocs), ばじょ
-bajo = {
+# Basho (llocs), ばしょ
+basho = {
     "classe": ("kyoushitsu", "きょうしつ"),
     "habitació": ("heya", "へや"),
-    "oficina": ("ofisu", "jimusho", "じむしょ", "オフィス"),
+    "oficina": ("ofisu", "jimusho", "オフィス", "じむしょ"),
     "lavabo": ("toire", "otearai", "トイレ", "おてあらい"),
-    "ascensor": ("ereveetaa", "えれべたあ", "エレベーター"),
-    "escales mecàniques": ("ecareetaa", "エカレーター"),
-    "escales": ("kaidan", "かいだん")
+    "ascensor": ("erebeetaa", "えれべえたあ", "エレベーター"),
+    "escales mecàniques": ("esukareetaa", "エスカレーター"),
+    "escales": ("kaidan", "かいだん"),
 }
 
-# Shijo (general)
+# General
 general = {
     "tela": ("nuno", "ぬの"),
     "tos": ("seki", "せき"),
     "mentida": ("uso", "うそ"),
     "terra": ("tsuchi", "つち"),
-    "vertical": ("tate", "たて"), # altura, allargada, vertical,
+    "vertical": ("tate", "たて"), # altura, allargada, vertical
     "negació": ("hitei", "ひてい"),
     "arbre": ("ki", "き"),
     "aire": ("kuuki", "くうき"),
     "passat": ("kako", "かこ"),
-    "avui": ("kyou", "きょう")
+    "avui": ("kyou", "きょう"),
 }
 
 # Família
 familia = {
     "filla": ("musume", "むすめ"),
-    "fill": ("musuko", "むすこ")
+    "fill": ("musuko", "むすこ"),
 }
 
 # Partícules
@@ -212,12 +211,12 @@ particules = {
 
 # Kore, sore, are i companyia
 koresoreare = {
-    "Esto, eso, aquello": ("kore, sore, are", "これ、それ、あれ"),
-    "Aquí, ahi, allá": ("koko, soko, asoko", "ここ、そこ、あそこ"),
-    "Este libro, ese libro, aquel libro": ("kono hon, sono hon, ano hon", "このほん、そのほん、あのほん"),
+    "això, allò (a prop teu), allò": ("kore, sore, are", "これ、それ、あれ"),
+    "aquí, allí (a prop teu), allà": ("koko, soko, asoko", "ここ、そこ、あそこ"),
+    "aquest llibre, aquest llibre (teu), aquell llibre": ("kono hon, sono hon, ano hon", "このほん、そのほん、あのほん"),
 }
 
 
-TOTS = karendaa | iro | persones | shokugyo | kuni | kaiwa | adjectius | karada | menjar | doobutsu | escolar | classe | bajo | general | familia | particules | koresoreare
-REPAS = adjectius | menjar | escolar | classe | bajo | general | familia
+TOTS = karendaa | iro | persones | shokugyou | kuni | kaiwa | adjectius | karada | menjar | doubutsu | escolar | classe | basho | general | familia | particules | koresoreare
+REPAS = adjectius | menjar | escolar | classe | basho | general | familia
 ULTIMA_CLASSE = None
