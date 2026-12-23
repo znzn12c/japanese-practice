@@ -201,12 +201,40 @@ familia = {
     "fill": ("musuko", "むすこ"),
 }
 
-# Partícules
-particules = {
-    "partícula idioma": ("go", "ご"),
-    "partícula persona": ("jin", "じん", "人"),
-    "partícula propietat": ("dare", "だれ"), # si està clar, es pot ometre
-    "partícula lloc": ("doko", "どこ"),
+# Partícules i pronoms
+particules_i_pronoms = {
+    "qui": ("dare", "donata" "だれ", "どなた"), # si està clar, es pot ometre
+    "què": ("nan", "nani", "なん", "なに"),
+    "on": ("doko", "どこ"),
+    "quan": ("itsu", "いつ"),
+    "com": ("dou", "どう"),
+    "per què?": ("doushite", "どうして"),
+    "quants?": ("ikutsu", "いくつ"),
+    "partícula tema": ("wa", "は"),
+    "partícula subjecte gramatical": ("ga", "が"),
+    "partícula complement directe": ("o", "を"),
+    "parícula possessió": ("no", "の"),
+    "partícula també/tampoc": ("mo", "も"),
+    "partícula destinació, ubicació, existència, temps concret, finalitat, CD": ("ni", "に"),
+    "partícula direcció": ("e", "へ"),
+    "partícula lloc on es fa una acció, mitjà, causa, límit": ("de", "で"),
+    "partícula origen, punt de partida (des de; a final de la frase indica perquè)": ("kara", "から"),
+    "partícula destí temporal (fins a; 'till')": ("made", "まで"),
+    "i": ("to", "と"),
+    "partícula que indica pregunta": ("ka", "か"),
+    "oi? (partícula confirmació)": ("ne", "ね"),
+    "partícula èmfasi": ("yo", "よ"),
+    "indicació idioma": ("go", "ご"),
+    "indicació nacionalitat": ("jin", "じん", "人"),
+}
+
+# Casos específics de "partícules i pronoms"
+especifics = {
+    "com fer-ho (afirmació)": ("dou yatte", "どうやって"),
+    "quin (entre tres coses o més)": ("dore", "どれ"),
+    "quin (entre dos)": ("dochira", "どちら"),
+    "quin (+ substantiu)": ("dono", "どの"),
+    "de quin tipus": ("don'na", "どんな"),
 }
 
 # Kore, sore, are i companyia
@@ -217,6 +245,6 @@ koresoreare = {
 }
 
 
-TOTS = karendaa | iro | persones | shokugyou | kuni | kaiwa | adjectius | karada | menjar | doubutsu | escolar | classe | basho | general | familia | particules | koresoreare
+TOTS = karendaa | iro | persones | shokugyou | kuni | kaiwa | adjectius | karada | menjar | doubutsu | escolar | classe | basho | general | familia | particules_i_pronoms | especifics | koresoreare
 REPAS = adjectius | menjar | escolar | classe | basho | general | familia
 ULTIMA_CLASSE = None
