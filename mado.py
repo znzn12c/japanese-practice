@@ -36,9 +36,9 @@ all_words_catalan = [word for word in SHIJO]
 all_words_nihongo = [SHIJO[word] for word in SHIJO]
 
 def Answer(possible_answers, definitive_answer, answer):
-    answer = "".join(answer.split()).lower()
-    possible_answers = ["".join(posan.split()).lower() for posan in possible_answers]
-    definitive_answer = ["".join(defan.split()).lower() for defan in definitive_answer]
+    answer = "".join(answer.split()).lower().replace(",","")
+    possible_answers = ["".join(posan.split()).lower().replace(",","") for posan in possible_answers]
+    definitive_answer = ["".join(defan.split()).lower().replace(",","") for defan in definitive_answer]
     if answer in possible_answers or definitive_answer[-1] in possible_answers:
         return True
     else:
