@@ -1,7 +1,7 @@
 # Shuffle random words to practice vocabulary
 # Català, romaji i hiragana/katakana (i poc a poc kanji)
 
-## SHIJO (diccionaris)
+## JISHO (diccionaris)
 
 # Karendaa
 karendaa = {

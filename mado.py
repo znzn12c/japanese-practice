@@ -1,11 +1,11 @@
 # Mado (finestra)
 
 import pygame
-from shijo import TOTS, REPAS
+from jisho import TOTS, REPAS
 from random import randint as rn
 from pathlib import Path
 
-from shijo import * # temporal
+from jisho import * # temporal
 
 pygame.init()
 
@@ -34,6 +34,15 @@ overlay.set_alpha(150) # 0 is transparent, 255 is solid color
 
 all_words_catalan = [word for word in SHIJO]
 all_words_nihongo = [SHIJO[word] for word in SHIJO]
+
+def Answer(possible_answers, definitive_answer, answer):
+    answer = "".join(answer.split()).lower()
+    possible_answers = ["".join(posan.split()).lower() for posan in possible_answers]
+    definitive_answer = ["".join(defan.split()).lower() for defan in definitive_answer]
+    if answer in possible_answers or definitive_answer[-1] in possible_answers:
+        return True
+    else:
+        return False
 
 # A game in pygame is a loop that does everything
 running = True
@@ -75,7 +84,7 @@ while running:
                 possible_answers = [pa for pa in SHIJO[word]]
                 definitive_answer = definitive_answer if definitive_answer != [] else [""]
                 print(definitive_answer)
-                if answer in possible_answers or definitive_answer[-1] in possible_answers:
+                if Answer(possible_answers, definitive_answer, answer):
                     print("CORRECTE!")
                     if correct_first_try:
                         all_words_catalan.remove(word)
