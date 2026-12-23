@@ -211,18 +211,18 @@ particules_i_pronoms = {
     "per què?": ("doushite", "どうして"),
     "quants?": ("ikutsu", "いくつ"),
     "partícula tema": ("wa", "は"),
-    "partícula subjecte gramatical": ("ga", "が"),
-    "partícula complement directe": ("o", "を"),
+    "partícula \nsubjecte gramatical": ("ga", "が"),
+    "partícula \ncomplement directe": ("o", "を"),
     "parícula possessió": ("no", "の"),
     "partícula també/tampoc": ("mo", "も"),
-    "partícula destinació, ubicació, existència, temps concret, finalitat, CD": ("ni", "に"),
+    "partícula destinació, \nubicació, existència, \ntemps concret,  \nfinalitat, CD": ("ni", "に"),
     "partícula direcció": ("e", "へ"),
-    "partícula lloc on es fa una acció, mitjà, causa, límit": ("de", "で"),
-    "partícula origen, punt de partida (des de; a final de la frase indica perquè)": ("kara", "から"),
-    "partícula destí temporal (fins a; 'till')": ("made", "まで"),
+    "partícula \nlloc on es fa una acció,\nmitjà, causa, límit": ("de", "で"),
+    "partícula origen, \npunt de partida \n(des de; a final de la frase \n indica perquè)": ("kara", "から"),
+    "partícula destí temporal \n(fins a; 'till')": ("made", "まで"),
     "i": ("to", "と"),
-    "partícula que indica pregunta": ("ka", "か"),
-    "oi? (partícula confirmació)": ("ne", "ね"),
+    "partícula que \n indica pregunta": ("ka", "か"),
+    "oi? \n(partícula confirmació)": ("ne", "ね"),
     "partícula èmfasi": ("yo", "よ"),
     "indicació idioma": ("go", "ご"),
     "indicació nacionalitat": ("jin", "じん", "人"),
@@ -230,18 +230,18 @@ particules_i_pronoms = {
 
 # Casos específics de "partícules i pronoms"
 especifics = {
-    "com fer-ho (afirmació)": ("dou yatte", "どうやって"),
-    "quin (entre tres coses o més)": ("dore", "どれ"),
-    "quin (entre dos)": ("dochira", "どちら"),
-    "quin (+ substantiu)": ("dono", "どの"),
+    "com fer-ho \n(afirmació)": ("dou yatte", "どうやって"),
+    "quin \n(entre tres coses o més)": ("dore", "どれ"),
+    "quin \n(entre dos)": ("dochira", "どちら"),
+    "quin \n(+ substantiu)": ("dono", "どの"),
     "de quin tipus": ("don'na", "どんな"),
 }
 
 # Kore, sore, are i companyia
 koresoreare = {
-    "això, allò (a prop teu), allò": ("kore, sore, are", "これ、それ、あれ"),
-    "aquí, allí (a prop teu), allà": ("koko, soko, asoko", "ここ、そこ、あそこ"),
-    "aquest llibre, aquest llibre (teu), aquell llibre": ("kono hon, sono hon, ano hon", "このほん、そのほん、あのほん"),
+    "això, \nallò (a prop teu), \nallò": ("kore, sore, are", "これ、それ、あれ"),
+    "aquí, \nallí (a prop teu), \nallà": ("koko, soko, asoko", "ここ、そこ、あそこ"),
+    "aquest llibre, \naquest llibre (teu), \naquell llibre": ("kono hon, sono hon, ano hon", "このほん、そのほん、あのほん"),
 }
 
 
